@@ -1,0 +1,221 @@
+/* ==== Global Styles ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+/* Header container with logo and nav side by side */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo styling */
+.logo {
+  height: 100px;        /* Adjust as needed */
+  width: auto;         /* Keeps proportions */
+  margin-right: 50px;
+}
+
+/* Optional: shrink logo on small screens */
+@media (max-width: 768px) {
+  .logo {
+    height: 40px;
+  }
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px 0;
+}
+
+h1, h2, h3 {
+  margin-bottom: 15px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+a {
+  text-decoration: none;
+  color: #0a66c2; /* CAIN-like blue accent */
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ==== Header ==== */
+header {
+  background-color: #004080; /* dark blue for header */
+  color: #fff;
+  padding: 15px 0;
+}
+
+header h1 {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 20px;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  font-weight: bold;
+}
+
+/* ==== Hero Section ==== */
+/* Hero section with inline image faded */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #f0f0f0; /* fallback color */
+  position: relative;
+}
+
+/* Make text black and bold */
+.hero h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+/* Style for the hero image */
+.hero-image {
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto;
+  display: block;
+
+  opacity: 100px;           /* fades image for better text readability */
+  border-radius: 10px;    /* optional rounded edges */
+}
+
+/* Button styling */
+.hero .btn {
+  display: inline-block;
+  background: #0a66c2;
+  color: #fff;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.hero .btn:hover {
+  background: #004080;
+}
+
+/* ==== Sections ==== */
+section {
+  padding: 50px 0;
+  background-color: #fff;
+  margin-bottom: 10px;
+}
+
+.program-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.program-item {
+  flex: 1 1 30%;
+  background: #f2f2f2;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.program-item h3 {
+  color: #004080;
+  margin-bottom: 10px;
+}
+
+/* ==== Footer ==== */
+footer {
+  background: #004080;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin-top: 10px;
+}
+
+footer nav ul li {
+  margin: 0 10px;
+}
+
+footer nav ul li a {
+  color: #fff;
+}
+
+/* ==== Responsive Design ==== */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .program-list {
+    flex-direction: column;
+  }
+
+  .program-item {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero h2 {
+    font-size: 1.5rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero .btn {
+    padding: 8px 16px;
+  }
+}
